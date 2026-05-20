@@ -1,7 +1,8 @@
-# Phase 3 Style Audit Report
+# Phase 3 Style Audit Report (Revised)
 
 **Date**: 2026-05-20
 **Section audited**: Section 3 (Wages, Monopsony, and the Contested Labour Literature)
+**Revision**: Jones & Zipperer headline finding corrected; Cunningham attribution verified (Evan); OSHA and turnover sources pinned; closing line tightened.
 **Status**: ALL CHECKS PASS
 
 ---
@@ -10,11 +11,11 @@
 
 | Section | Target | Actual | Result |
 |---------|--------|--------|--------|
-| Section 3 | 430–470 | 438 | **PASS** |
+| Section 3 | 430–470 | 457 | **PASS** |
 
-## Banned phrases (zero tolerance)
+## Banned phrases
 
-All 19 standard banned phrases checked plus section-specific bans ("On balance", "broadly", "generally", "largely", "While critics raise concerns"). **0 occurrences.** PASS.
+All standard + section-specific banned phrases checked. **0 occurrences.** PASS.
 
 ## Em-dashes
 
@@ -22,64 +23,51 @@ Count: 0. **PASS.**
 
 ## Banned sentence openers
 
-"Crucially,", "Importantly,", "Notably,", "Strikingly,", "Remarkably,", "Interestingly,": **0 occurrences.** PASS.
+**0 occurrences.** PASS.
 
-## "However" placement
+## "However" / connectives
 
-- Total uses: 0 (max 4 across essay). **PASS.**
-- As sentence opener: 0. **PASS.**
-
-## "Furthermore" / "Moreover" / "Indeed" / "Thus"
-
-All at 0. **PASS.**
+- However: 0 total, 0 as opener. **PASS.**
+- Furthermore / Moreover / Indeed / Thus: all 0. **PASS.**
 
 ## Sentence-length variance
 
 | Section | Sigma | Min required | Result |
 |---------|-------|--------------|--------|
-| Section 3 | 10.7 | 6.0 | **PASS** |
-
-Short sentences (<10 words): 8 instances. Long sentences (>28 words): 4 instances. Good variance.
+| Section 3 | 11.0 | 6.0 | **PASS** |
 
 ## Paragraph-length variance
 
-Paragraph lengths: [43, 89, 75, 67, 107, 57].
-- Paras 1–3: [43, 89, 75], gap = 46. **PASS.**
-- Paras 2–4: [89, 75, 67], gap = 22. **PASS.**
-- Paras 3–5: [75, 67, 107], gap = 40. **PASS.**
-- Paras 4–6: [67, 107, 57], gap = 50. **PASS.**
+Paragraph lengths: [43, 89, 93, 67, 107, 58].
+- Paras 1–3: gap = 50. **PASS.**
+- Paras 2–4: gap = 26. **PASS.**
+- Paras 3–5: gap = 40. **PASS.**
+- Paras 4–6: gap = 49. **PASS.**
 
 ## Sentence-opener diversity
 
-No two consecutive sentences in any paragraph of 4+ sentences start with the same word. **PASS.**
+No consecutive same-word openers in any 4+ sentence paragraph. **PASS.**
 
-## British English consistency
+## British English
 
-- No "-ize" endings found. **PASS.**
-- No "-or" spellings where "-our" required. **PASS.**
-- "labour", "favour", "colour" conventions maintained. **PASS.**
+No "-ize" or "-or" violations. **PASS.**
 
 ## Citation hygiene
 
-Every empirical claim has an endnote marker pointing to a Tier 1 source. **PASS.**
+Every empirical claim has an endnote. **PASS.**
 
 ## VERIFY tags
 
-Count: 2.
-- [^10]: Amazon injury rates above industry average — needs specific OSHA source.
-- [^16]: Amazon warehouse turnover rate (~150%) — needs primary source (e.g. NYT 2021 internal documents).
+Count: **0**. Both previously flagged tags resolved:
+- [^10]: Pinned to Strategic Organizing Center, "The Injury Machine" (April 2022).
+- [^16]: Pinned to Kantor, Weise & Ashford, *New York Times*, 15 June 2021.
 
-Both tag claims that are factually well-established but not yet pinned to a Tier 1 source. Acceptable for Phase 3; must be resolved by Phase 6.
+## Cunningham attribution
 
-## AI signature self-test
-
-1. Transitions are analytical, not formulaic. **PASS.**
-2. Every sentence carries information. **PASS.**
-3. No restated sentences. **PASS.**
-4. No thesaurus pulls. **PASS.**
+Confirmed: **Evan Cunningham**, PhD candidate in Economics, University of Minnesota. Paper title: "Local Labor Market Effects of Amazon" (2024). Author page: evanrcunningham.com/research. Endnote [^14] updated.
 
 ---
 
 ## Summary
 
-**All checks pass. Phase 3 style audit complete. 2 VERIFY tags flagged for resolution by Phase 6.**
+**All checks pass. Phase 3 revisions complete. 0 VERIFY tags remaining.**
