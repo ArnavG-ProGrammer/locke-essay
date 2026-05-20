@@ -12,19 +12,25 @@ Amazon's pricing discipline is not accidental. Bezos's 1997 letter to shareholde
 
 Lina Khan's 'Amazon's Antitrust Paradox' (2017) presents the strongest counter-argument: Amazon priced below cost to capture market share and will raise prices once dominance is secure, a predatory-pricing model in which short-run consumer gains mask long-run consumer losses.[^4] Khan argued in 2017 that the predicted price hikes were overdue and would arrive once Amazon's dominance was consolidated. Nearly a decade later, BLS price data from 2006 to 2024 show no such inflection: IT hardware and services fell from an index of 100 to approximately 56, while headline CPI rose to 156 over the same period (Fig. 1).[^5] Recreational books, Amazon's original category, remained flat in nominal terms, meaning substantial real-terms deflation against headline inflation. Khan's model requires price hikes following dominance. The hikes have not materialised.
 
-![](figures/fig1_price_deflation.png)
-
-*Fig. 1: Real price indices for recreational books and IT hardware and services versus headline CPI, indexed to 2006=100.*
-
-*Source: US Bureau of Labor Statistics via FRED, series CUUR0000SERG02, CUSR0000SEEE, CPIAUCSL.*
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/fig1_price_deflation.png}
+\\[0.5em]
+{\itshape\small Fig. 1: Real price indices for recreational books and IT hardware and services versus headline CPI, indexed to 2006=100.}
+\\[0.25em]
+{\itshape\small Source: US Bureau of Labor Statistics via FRED, series CUUR0000SERG02, CUSR0000SEEE, CPIAUCSL.}
+\end{figure}
 
 Brynjolfsson, Collis, and Eggers (2019) measured consumer surplus from digital services using incentive-compatible discrete-choice experiments.[^6] Their median willingness-to-accept estimates: $17,530 per year to forgo search engines, $8,414 for email, $3,648 for digital maps (Fig. 2). E-commerce registered $842 per year. Amazon Prime at $139 per year sits in a comparable surplus regime: users reveal through continued subscription that the service is worth substantially more than its price.
 
-![](figures/fig2_consumer_surplus.png)
-
-*Fig. 2: Median annual willingness-to-accept compensation to forgo selected digital services, US users, 2019.*
-
-*Source: Brynjolfsson, Collis & Eggers (2019), PNAS 116(15), Table 2.*
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/fig2_consumer_surplus.png}
+\\[0.5em]
+{\itshape\small Fig. 2: Median annual willingness-to-accept compensation to forgo selected digital services, US users, 2019.}
+\\[0.25em]
+{\itshape\small Source: Brynjolfsson, Collis \& Eggers (2019), PNAS 116(15), Table 2.}
+\end{figure}
 
 Amazon holds roughly 40% of US e-commerce and 6.6% of total US retail.[^7] [^8] The dual statistic matters: 'dominates online retail' and 'controls retail' are different claims, and the second is false. Bork's consumer-welfare standard draws the relevant line: scale is not monopoly power, and only monopoly power constitutes consumer harm in the welfare-economic sense.[^9] Amazon's sustained price discipline under pressure from Walmart, Costco, and Temu/Shein confirms scale rather than the conditions for monopoly rent.
 
@@ -38,11 +44,14 @@ Jones and Zipperer (2018) produced the most cited critical study. Their headline
 
 Post-2018 studies reverse the sign. Cunningham (2024) finds +1.0 percentage point employment and +0.7% wages in metropolitan areas receiving Amazon fulfilment centres.[^14] Oxford Economics (2025) reports +2.6% weekly wages over five years across 55 counties, alongside a 0.48 percentage point drop in Medicaid enrolment.[^15] The temporal gradient is clear: more recent data yields more positive findings, with the $15 wage floor as the most plausible structural break.
 
-![](figures/fig3_wage_floor.png)
-
-*Fig. 3: Amazon US starting hourly wage versus federal minimum wage and BLS warehousing median, 2010–2024.*
-
-*Source: Amazon press releases; US Department of Labor (FRED series STTMINWGFG); BLS Occupational Employment Statistics (occupation code 53-7065).*
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/fig3_wage_floor.png}
+\\[0.5em]
+{\itshape\small Fig. 3: Amazon US starting hourly wage versus federal minimum wage and BLS warehousing median, 2010--2024.}
+\\[0.25em]
+{\itshape\small Source: Amazon press releases; US Department of Labor (FRED series STTMINWGFG); BLS Occupational Employment Statistics (occupation code 53-7065).}
+\end{figure}
 
 Applied to Amazon, Manning's three conditions fail on the evidence. Worker mobility is high: Amazon's own turnover rate, frequently reported above 100% annually at fulfilment centres, confirms that exit is a meaningful option.[^16] Employer demand is not concentrated: Amazon competes for warehouse labour against retail, food service, and logistics employers in every metropolitan area it enters, and Cunningham's data shows local warehousing wages rising after Amazon entry, not falling.[^14] Wages are not persistently below marginal product: post-2018, Amazon's starting wage exceeds the BLS warehousing median in every year from 2021 onward (Fig. 3). All three conditions point the same direction.
 
@@ -52,11 +61,14 @@ A workplace can be demanding without being exploitative in the sense the term ca
 
 If neither customers nor workers paid for Bezos's fortune, the source must lie elsewhere. The answer is in the bankruptcy data. Between 2008 and 2020, seven major US retailers filed for Chapter 11: Circuit City (2008), Borders (2011), RadioShack (2015), Sports Authority (2016), Toys R Us (2017), Sears (2018), and Pier 1 (2020).[^17] Each lost share to a firm whose logistics were faster, prices lower, and selection larger.
 
-![](figures/fig4_creative_destruction.png)
-
-*Fig. 4: Major US retail bankruptcies overlaid with Amazon net sales, 1995–2020 (log scale).*
-
-*Source: Amazon 10-K filings; S&P Global Market Intelligence retail bankruptcy database.*
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/fig4_creative_destruction.png}
+\\[0.5em]
+{\itshape\small Fig. 4: Major US retail bankruptcies overlaid with Amazon net sales, 1995--2020 (log scale).}
+\\[0.25em]
+{\itshape\small Source: Amazon 10-K filings; S\&P Global Market Intelligence retail bankruptcy database.}
+\end{figure}
 
 The transfer ran from the equity holders of less efficient firms to those of a more efficient one, mediated by customers who selected the better option. Customers did not fund the transfer. They triggered it by exercising choice, and the value of the incumbents' lost market share flowed to the firm that earned it. Schumpeter called this the 'perennial gale of creative destruction': the process by which competitive economies dissolve the rents of incumbents and reallocate them to more productive entrants, which he identified as 'the essential fact about capitalism.'[^18]
 
