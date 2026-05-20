@@ -1,7 +1,8 @@
-# Phase 2 Style Audit Report
+# Phase 2 Style Audit Report (Revised)
 
 **Date**: 2026-05-20
 **Sections audited**: Section 1 (Introduction), Section 2 (Customer Surplus)
+**Revision**: Post-author-review edits applied (opening line, Khan timing, figure reorder)
 **Status**: ALL CHECKS PASS
 
 ---
@@ -10,14 +11,12 @@
 
 | Section | Target | Actual | Result |
 |---------|--------|--------|--------|
-| Section 1 (Introduction) | 180–220 | 197 | **PASS** |
-| Section 2 (Customer Surplus) | 380–420 | 395 | **PASS** |
+| Section 1 (Introduction) | 180–220 | 185 | **PASS** |
+| Section 2 (Customer Surplus) | 380–420 | 410 | **PASS** |
 
 ## Banned phrases (zero tolerance)
 
 All 19 banned phrases checked. **0 occurrences.** PASS.
-
-Phrases checked: "It is worth noting that", "It is important to consider", "One might argue that", "In conclusion", "To conclude", "This essay will argue that", "In today's world", "In modern society", "Delve into", "navigate", "landscape", "ecosystem", "leverage" (verb), "tapestry", "It cannot be denied that", "There is no doubt that", "Game-changer", "paradigm shift", "revolutionary".
 
 ## Em-dashes
 
@@ -43,19 +42,19 @@ Count: 0. **PASS.**
 
 ## Sentence-length variance
 
-| Section | Mean | Sigma | Min required | Result |
-|---------|------|-------|--------------|--------|
-| Section 1 | 24.6 | 14.9 | 6.0 | **PASS** |
-| Section 2 | 18.6 | 10.2 | 6.0 | **PASS** |
+| Section | Sigma | Min required | Result |
+|---------|-------|--------------|--------|
+| Section 1 | 12.5 | 6.0 | **PASS** |
+| Section 2 | 10.2 | 6.0 | **PASS** |
 
 ## Paragraph-length variance
 
-Section 1 paragraph lengths: [80, 117]. Only 2 paragraphs; no trio to test. **PASS.**
+Section 1 paragraph lengths: [79, 106]. Only 2 paragraphs; no trio to test. **PASS.**
 
-Section 2 paragraph lengths: [54, 83, 67, 122, 69].
-- Paras 1–3: [54, 83, 67], gap = 29. **PASS.**
-- Paras 2–4: [83, 67, 122], gap = 55. **PASS.**
-- Paras 3–5: [67, 122, 69], gap = 55. **PASS.**
+Section 2 paragraph lengths: [54, 89, 126, 67, 74].
+- Paras 1–3: [54, 89, 126], gap = 72. **PASS.**
+- Paras 2–4: [89, 126, 67], gap = 59. **PASS.**
+- Paras 3–5: [126, 67, 74], gap = 59. **PASS.**
 
 ## Sentence-opener diversity
 
@@ -63,30 +62,24 @@ No two consecutive sentences in any paragraph of 4+ sentences start with the sam
 
 ## British English consistency
 
-- No "-ize" endings found (excluding "size", "prize"). **PASS.**
+- No "-ize" endings found. **PASS.**
 - No "-or" spellings where "-our" required. **PASS.**
-- Single quotes used for primary quotation throughout. **PASS.**
+- Single quotes used for primary quotation. **PASS.**
 
 ## Citation hygiene
 
-Every empirical claim has an endnote marker. No untagged claims. **PASS.**
+Every empirical claim has an endnote marker. **PASS.**
 
 ## VERIFY tags
 
 Count: 0. All claims sourced from Tier 1. **PASS.**
 
-## AI signature self-test
+## Figure ordering
 
-Reviewed each section for:
-1. Generic transitions — none found; transitions are analytical.
-2. Framing-only sentences — none; every sentence carries information.
-3. Restated sentences — none detected.
-4. Thesaurus pulls — no unusual vocabulary substitutions.
-
-**PASS.**
+Fig. 1 (price deflation) now appears before Fig. 2 (consumer surplus) in the prose, matching figure numbers to appearance order. **PASS.**
 
 ---
 
 ## Summary
 
-**All 14 checks pass. Phase 2 style audit complete.**
+**All checks pass. Phase 2 revisions complete.**
