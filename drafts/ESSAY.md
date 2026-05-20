@@ -132,10 +132,10 @@ Oxford Economics. 'Amazon's Impact on Local Economies.' Commissioned report, Oct
 
 Schumpeter, Joseph A. *Capitalism, Socialism and Democracy*. New York: Harper & Brothers, 1942.
 
-S&P Global Market Intelligence. Retail bankruptcy database.
+S&P Global Market Intelligence. *Retail Bankruptcy Database*. New York: S&P Global, accessed 2025.
 
 Strategic Organizing Center. 'The Injury Machine: How Amazon's Production System Hurts Workers.' April 2022. https://thesoc.org/resources/the-injury-machine-how-amazons-production-system-hurts-workers/.
 
-US Bureau of Labor Statistics. FRED series CUUR0000SERG02, CUSR0000SEEE, CPIAUCSL, STTMINWGFG.
+US Bureau of Labor Statistics. Consumer Price Index and Quarterly Census of Employment and Wages, retrieved from FRED, Federal Reserve Bank of St. Louis. Series CUUR0000SERG02 (Recreational Books), CUSR0000SEEE (Information Technology, Hardware and Services), CPIAUCSL (All Items), STTMINWGFG (Federal Minimum Wage).
 
 US Census Bureau. *Quarterly E-Commerce Reports, Q2 2024*. Suitland, MD: US Department of Commerce, 2024.
