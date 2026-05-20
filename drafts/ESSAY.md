@@ -12,7 +12,7 @@ Amazon's pricing discipline is not accidental. Bezos's 1997 letter to shareholde
 
 Lina Khan's 'Amazon's Antitrust Paradox' (2017) presents the strongest counter-argument: Amazon priced below cost to capture market share and will raise prices once dominance is secure, a predatory-pricing model in which short-run consumer gains mask long-run consumer losses.[^4] Khan argued in 2017 that the predicted price hikes were overdue and would arrive once Amazon's dominance was consolidated. Nearly a decade later, BLS price data from 2006 to 2024 show no such inflection: IT hardware and services fell from an index of 100 to approximately 56, while headline CPI rose to 156 over the same period (Fig. 1).[^5] Recreational books, Amazon's original category, remained flat in nominal terms, meaning substantial real-terms deflation against headline inflation. Khan's model requires price hikes following dominance. The hikes have not materialised.
 
-![Fig. 1](../figures/fig1_price_deflation.png)
+![](figures/fig1_price_deflation.png)
 
 *Fig. 1: Real price indices for recreational books and IT hardware and services versus headline CPI, indexed to 2006=100.*
 
@@ -20,7 +20,7 @@ Lina Khan's 'Amazon's Antitrust Paradox' (2017) presents the strongest counter-a
 
 Brynjolfsson, Collis, and Eggers (2019) measured consumer surplus from digital services using incentive-compatible discrete-choice experiments.[^6] Their median willingness-to-accept estimates: $17,530 per year to forgo search engines, $8,414 for email, $3,648 for digital maps (Fig. 2). E-commerce registered $842 per year. Amazon Prime at $139 per year sits in a comparable surplus regime: users reveal through continued subscription that the service is worth substantially more than its price.
 
-![Fig. 2](../figures/fig2_consumer_surplus.png)
+![](figures/fig2_consumer_surplus.png)
 
 *Fig. 2: Median annual willingness-to-accept compensation to forgo selected digital services, US users, 2019.*
 
@@ -38,7 +38,7 @@ Jones and Zipperer (2018) produced the most cited critical study. Their headline
 
 Post-2018 studies reverse the sign. Cunningham (2024) finds +1.0 percentage point employment and +0.7% wages in metropolitan areas receiving Amazon fulfilment centres.[^14] Oxford Economics (2025) reports +2.6% weekly wages over five years across 55 counties, alongside a 0.48 percentage point drop in Medicaid enrolment.[^15] The temporal gradient is clear: more recent data yields more positive findings, with the $15 wage floor as the most plausible structural break.
 
-![Fig. 3](../figures/fig3_wage_floor.png)
+![](figures/fig3_wage_floor.png)
 
 *Fig. 3: Amazon US starting hourly wage versus federal minimum wage and BLS warehousing median, 2010–2024.*
 
@@ -52,7 +52,7 @@ A workplace can be demanding without being exploitative in the sense the term ca
 
 If neither customers nor workers paid for Bezos's fortune, the source must lie elsewhere. The answer is in the bankruptcy data. Between 2008 and 2020, seven major US retailers filed for Chapter 11: Circuit City (2008), Borders (2011), RadioShack (2015), Sports Authority (2016), Toys R Us (2017), Sears (2018), and Pier 1 (2020).[^17] Each lost share to a firm whose logistics were faster, prices lower, and selection larger.
 
-![Fig. 4](../figures/fig4_creative_destruction.png)
+![](figures/fig4_creative_destruction.png)
 
 *Fig. 4: Major US retail bankruptcies overlaid with Amazon net sales, 1995–2020 (log scale).*
 
@@ -62,7 +62,7 @@ The transfer ran from the equity holders of less efficient firms to those of a m
 
 The moral question sharpens once the mechanism is named. Consider what Borders lost. A book buyer in 1997 paid five dollars more for the same title at Borders than she would later pay at Amazon. That five dollars was not a return on Borders' productive superiority; it was a rent sustained by the absence of a viable alternative. When the alternative arrived, the rent dissolved. The five dollars returned to the buyer. Borders' shareholders lost not a property but a privilege, and the distinction matters.
 
-Locke's *Second Treatise* supplies the test. Property, on Locke's account, originates in labour: 'the labour of his body, and the work of his hands, we may say, are properly his.'[^19] Bezos's wealth corresponds to a productive contribution that did not previously exist: a retail logistics system serving hundreds of millions of customers at lower cost than any predecessor. The proviso asks a harder question: does the accumulation leave 'enough, and as good, left in common for others'?[^19] The evidence from Sections 2 and 3 answers directly. Customers retained more surplus. Workers earned higher wages after 2018. The only party left worse off was the incumbent shareholder, and the incumbent's margin was not Lockean property. It was a conditional rent that the proviso was never designed to protect.
+Locke's *Second Treatise* supplies the test. Property, on Locke's account, originates in labour: 'the labour of his body, and the work of his hands, we may say, are properly his.'[^19] Bezos's wealth corresponds to a productive contribution that did not previously exist: a retail logistics system serving hundreds of millions of customers at lower cost than any predecessor. The proviso asks a harder question: does the accumulation leave 'enough, and as good, left in common for others'?[^19b] The evidence from Sections 2 and 3 answers directly. Customers retained more surplus. Workers earned higher wages after 2018. The only party left worse off was the incumbent shareholder, and the incumbent's margin was not Lockean property. It was a conditional rent that the proviso was never designed to protect.
 
 Bezos's fortune, tested against both the Schumpeterian mechanism and the Lockean standard, is a textbook case of wealth that tracks productive contribution rather than extraction.
 
@@ -81,8 +81,6 @@ The consumer-surplus evidence and eighteen years of price data show that Amazon'
 The mechanism is Schumpeterian creative destruction. The transfer dissolved incumbent rents rather than creating new ones. Tested against Locke's proviso, the accumulation left customers, workers, and the broader labour market strictly better off. The only losers were the holders of conditional privileges that competition was always entitled to remove.
 
 To answer the question as posed: neither.
-
-## Endnotes
 
 [^1]: The question as posed ('at the expense of his customers, his employees, neither or both?') already separates these categories. The task is to take the separation seriously.
 [^2]: Joseph A. Schumpeter, *Capitalism, Socialism and Democracy* (New York: Harper & Brothers, 1942), 83.
@@ -103,6 +101,7 @@ To answer the question as posed: neither.
 [^17]: S&P Global Market Intelligence, retail bankruptcy database. Filing years: Circuit City (November 2008), Borders Group (February 2011), RadioShack (February 2015), Sports Authority (March 2016), Toys 'R' Us (September 2017), Sears Holdings (October 2018), Pier 1 Imports (February 2020).
 [^18]: Schumpeter, *Capitalism*, 83.
 [^19]: John Locke, *Second Treatise of Government* (London, 1689), §27.
+[^19b]: Ibid.
 
 ## Bibliography
 
