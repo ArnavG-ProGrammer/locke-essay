@@ -1,12 +1,14 @@
 #!/bin/bash
-# Submission PDF build script for John Locke Economics Q3
-# Run from ~/locke-submission directory
-
+# John Locke Economics Q3 — PDF build script
+# Run from ~/locke-submission
 set -e
-
-# Requires: Python 3.12+ with fpdf2, Pillow, pymupdf
-# Install: pip install fpdf2 Pillow pymupdf
-
-python build_pdf.py
-
+pandoc ESSAY.md \
+    --pdf-engine=xelatex \
+    --variable=mainfont:"Times New Roman" \
+    --variable=fontsize:11pt \
+    --variable=linestretch:1.15 \
+    --variable=geometry:"margin=1in" \
+    --variable=papersize:a4 \
+    --resource-path=. \
+    --output=Arnav-Goyal-Economics-Q3.pdf
 echo "PDF generated: Arnav-Goyal-Economics-Q3.pdf"
