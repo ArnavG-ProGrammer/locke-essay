@@ -1,0 +1,38 @@
+{
+  "fig1": {
+    "base_year": 2006,
+    "books_2024": 95.38,
+    "electronics_2024": 56.15,
+    "headline_2024": 155.64,
+    "headline_minus_electronics_2024": 99.49
+  },
+  "fig2": {
+    "Music": 168,
+    "Social media": 322,
+    "E-commerce": 842,
+    "Video streaming": 1173,
+    "Digital maps": 3648,
+    "Email": 8414,
+    "Search engines": 17530
+  },
+  "fig3": {
+    "fed_min_2010": 7.25,
+    "fed_min_2024": 7.25,
+    "amazon_2018": 15.0
+  },
+  "fig4": {
+    "revenue_1997": 147.8,
+    "revenue_2000": 2762,
+    "revenue_2010": 34204,
+    "revenue_2020": 386064,
+    "bankruptcies": {
+      "Borders": 2011,
+      "Circuit City": 2008,
+      "RadioShack": 2015,
+      "Sports Authority": 2016,
+      "Toys R Us": 2017,
+      "Sears": 2018,
+      "Pier 1": 2020
+    }
+  }
+}
