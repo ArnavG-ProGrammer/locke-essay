@@ -1,8 +1,8 @@
-# Phase 3 Style Audit Report (Revised)
+# Phase 3 Style Audit Report (Final)
 
 **Date**: 2026-05-20
 **Section audited**: Section 3 (Wages, Monopsony, and the Contested Labour Literature)
-**Revision**: Jones & Zipperer headline finding corrected; Cunningham attribution verified (Evan); OSHA and turnover sources pinned; closing line tightened.
+**Revision**: Opening paragraph now carries specific SOC injury statistics (6.8 vs 3.3, 2021 data); endnote [^10] corrected.
 **Status**: ALL CHECKS PASS
 
 ---
@@ -11,11 +11,11 @@
 
 | Section | Target | Actual | Result |
 |---------|--------|--------|--------|
-| Section 3 | 430–470 | 457 | **PASS** |
+| Section 3 | 430–470 | 462 | **PASS** |
 
 ## Banned phrases
 
-All standard + section-specific banned phrases checked. **0 occurrences.** PASS.
+**0 occurrences.** PASS.
 
 ## Em-dashes
 
@@ -27,47 +27,34 @@ Count: 0. **PASS.**
 
 ## "However" / connectives
 
-- However: 0 total, 0 as opener. **PASS.**
-- Furthermore / Moreover / Indeed / Thus: all 0. **PASS.**
+All at 0. **PASS.**
 
 ## Sentence-length variance
 
-| Section | Sigma | Min required | Result |
-|---------|-------|--------------|--------|
-| Section 3 | 11.0 | 6.0 | **PASS** |
+Sigma: 10.6 (min 6.0). **PASS.**
 
 ## Paragraph-length variance
 
-Paragraph lengths: [43, 89, 93, 67, 107, 58].
-- Paras 1–3: gap = 50. **PASS.**
+Paragraph lengths: [55, 89, 93, 67, 100, 58].
+- Paras 1–3: gap = 38. **PASS.**
 - Paras 2–4: gap = 26. **PASS.**
-- Paras 3–5: gap = 40. **PASS.**
-- Paras 4–6: gap = 49. **PASS.**
+- Paras 3–5: gap = 33. **PASS.**
+- Paras 4–6: gap = 42. **PASS.**
 
 ## Sentence-opener diversity
 
-No consecutive same-word openers in any 4+ sentence paragraph. **PASS.**
+No consecutive same-word openers. **PASS.**
 
 ## British English
 
-No "-ize" or "-or" violations. **PASS.**
-
-## Citation hygiene
-
-Every empirical claim has an endnote. **PASS.**
+No violations. **PASS.**
 
 ## VERIFY tags
 
-Count: **0**. Both previously flagged tags resolved:
-- [^10]: Pinned to Strategic Organizing Center, "The Injury Machine" (April 2022).
-- [^16]: Pinned to Kantor, Weise & Ashford, *New York Times*, 15 June 2021.
-
-## Cunningham attribution
-
-Confirmed: **Evan Cunningham**, PhD candidate in Economics, University of Minnesota. Paper title: "Local Labor Market Effects of Amazon" (2024). Author page: evanrcunningham.com/research. Endnote [^14] updated.
+Count: **0.**
 
 ---
 
 ## Summary
 
-**All checks pass. Phase 3 revisions complete. 0 VERIFY tags remaining.**
+**All checks pass. Phase 3 final.**
