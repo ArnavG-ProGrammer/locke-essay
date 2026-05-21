@@ -21,7 +21,7 @@ Lina Khan's 'Amazon's Antitrust Paradox' (2017) presents the strongest counter-a
 {\itshape\small Source: US Bureau of Labor Statistics via FRED, series CUUR0000SERG02, CUSR0000SEEE, CPIAUCSL.}
 \end{figure}
 
-Brynjolfsson, Collis, and Eggers (2019) measured consumer surplus from digital services using incentive-compatible discrete-choice experiments.[^6] Their median willingness-to-accept estimates: $17,530 per year to forgo search engines, $8,414 for email, $3,648 for digital maps (Fig. 2). E-commerce registered $842 per year. Amazon Prime at $139 per year sits in a comparable surplus regime: users reveal through continued subscription that the service is worth substantially more than its price.
+Brynjolfsson, Collis, and Eggers (2019) measured consumer surplus from digital services using incentive-compatible discrete-choice experiments.[^6] Their median willingness-to-accept estimates: $17,530 per year to forgo search engines, $8,414 for email, $3,648 for digital maps (Fig. 2). E-commerce registered $842 per year. Amazon Prime at $139 per year sits in a comparable surplus regime: users reveal through continued subscription that the service is worth substantially more than its price. A sceptic notes that Amazon has raised the Prime fee from $79 to $139 since 2014 and has expanded on-platform advertising, both of which erode surplus at the margin. The objection has force but not enough. Renewal rates above ninety per cent through successive price rises indicate that willingness-to-pay has risen faster than the fee, and the surplus gap, while narrower than a decade ago, remains substantially positive.
 
 \begin{figure}[H]
 \centering
@@ -32,7 +32,7 @@ Brynjolfsson, Collis, and Eggers (2019) measured consumer surplus from digital s
 {\itshape\small Source: Brynjolfsson, Collis \& Eggers (2019), PNAS 116(15), Table 2.}
 \end{figure}
 
-Amazon holds roughly 40% of US e-commerce and 6.6% of total US retail.[^7] [^8] The dual statistic matters: 'dominates online retail' and 'controls retail' are different claims, and the second is false. Bork's consumer-welfare standard draws the relevant line: scale is not monopoly power, and only monopoly power constitutes consumer harm in the welfare-economic sense.[^9] Amazon's sustained price discipline under pressure from Walmart, Costco, and Temu/Shein confirms scale rather than the conditions for monopoly rent.
+The objection that Amazon wields monopoly power in 2026 founders on the same distinction. Amazon holds roughly 40% of US e-commerce but only 6.6% of total US retail.[^7] [^8] The dual statistic matters: 'dominates online retail' and 'controls retail' are different claims, and the second is false. Bork's consumer-welfare standard draws the relevant line: scale is not monopoly power, and only monopoly power constitutes consumer harm in the welfare-economic sense.[^9] Amazon's sustained price discipline under pressure from Walmart, Costco, and Temu/Shein confirms scale rather than the conditions for monopoly rent.
 
 ## Wages, Monopsony, and the Contested Labour Literature
 
