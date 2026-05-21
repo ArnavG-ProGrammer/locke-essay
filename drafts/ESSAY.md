@@ -1,16 +1,14 @@
 # The Misattribution of Bezos's Wealth
 
-Public criticism of Jeff Bezos's fortune typically takes three forms: that he extracted wealth from customers through monopolistic pricing, that he exploited workers through suppressed wages, and that he displaced competitors through superior efficiency. These are not the same claim. Each implies a different mechanism, a different injured party, and a different moral verdict. Critics who treat them as interchangeable commit a category error that collapses a question about the source of wealth into a question about its size.[^1]
+Jeff Bezos built a fortune exceeding two hundred billion dollars. The question is who paid. Public debate names two suspects: customers, through monopoly pricing, and employees, through suppressed wages. These are distinct claims — each implying a different mechanism, a different injured party, a different moral verdict — and conflating them collapses the question before it has been asked.
 
-Schumpeter's 'perennial gale of creative destruction' supplies the frame the question demands.[^2] Competitive economies generate fortunes not only through extraction or exploitation but through displacement: a more efficient entrant captures share from incumbents, transferring value from the equity holders of old firms to those of the new. Consumers mediate this transfer rather than fund it. Bezos got rich neither at the expense of his customers nor his employees. He got rich at the expense of competitors and incumbent capital, through the Schumpeterian mechanism of creative destruction: the dissolution of unearned rents that incumbent retailers had been extracting from the same consumers Amazon went on to serve.
+This essay argues that the evidence acquits Bezos on both charges. Customers gained surplus. Workers, after a structural break in 2018, gained wages. The wealth came from the destruction of incumbent retail rents through Schumpeterian creative destruction: value transferred from the equity of less efficient firms to a more efficient entrant, mediated by consumer choice. But the defence is incomplete if it stops there. The question names two parties and omits a third. Amazon's Marketplace sellers — two million independent merchants — face platform fees that now absorb more than half their revenue. The answer to the question as posed is *neither*. The question itself, however, is poorly aimed.
 
-## Customer Surplus and the Predatory-Pricing Hypothesis
+## The Consumer Channel
 
-Customer harm requires one of two conditions: the price exceeds the buyer's reservation value, or the transaction rests on information asymmetry that would change the buyer's decision if corrected. Neither holds for Amazon's core retail business. Prices are transparent, alternatives are a click away, and buyers defect costlessly to Walmart, Target, or Shopify-enabled competitors.
+The strongest consumer-harm thesis belongs to Lina Khan. Her 'Amazon's Antitrust Paradox' contends that Amazon pursued below-cost pricing to capture market share, deferring monopoly rents until dominance was unassailable.[^1] The thesis is falsifiable. After nine years, the predicted reversal has not materialised.
 
-Amazon's pricing discipline is not accidental. Bezos's 1997 letter to shareholders stated the strategy explicitly: prioritise long-term market share over short-term margins, compress prices to the lowest sustainable level, and bet that customer loyalty would compound over time.[^3] This is a strategic wager that customer-friendliness produces scale, that scale produces cost advantages, and that those cost advantages fund the next round of price compression. The mechanism runs in the opposite direction to extraction: low prices are the input that produces scale, not the residual claim left over after extraction.
-
-Lina Khan's 'Amazon's Antitrust Paradox' (2017) presents the strongest counter-argument: Amazon priced below cost to capture market share and will raise prices once dominance is secure, a predatory-pricing model in which short-run consumer gains mask long-run consumer losses.[^4] Khan argued in 2017 that the predicted price hikes were overdue and would arrive once Amazon's dominance was consolidated. Nearly a decade later, BLS price data from 2006 to 2024 show no such inflection: IT hardware and services fell from an index of 100 to approximately 56, while headline CPI rose to 156 over the same period (Fig. 1).[^5] Recreational books, Amazon's original category, remained flat in nominal terms, meaning substantial real-terms deflation against headline inflation. Khan's model requires price hikes following dominance. The hikes have not materialised.
+BLS data from 2006 to 2024 show unbroken deflation in Amazon's core categories: IT hardware fell from an index of 100 to roughly 56, while headline CPI rose to 156 (Fig. 1).[^2] Recreational books — the founding product line — held flat in nominal terms, meaning steep real decline. Khan's model demands a price inflection. There is none. Bezos's 1997 letter to shareholders explains why: the strategy was to compress prices permanently, betting that loyalty would compound into scale.[^3] Low prices are the cause of Amazon's dominance, not a temporary cost of acquiring it.
 
 \begin{figure}[H]
 \centering
@@ -21,7 +19,7 @@ Lina Khan's 'Amazon's Antitrust Paradox' (2017) presents the strongest counter-a
 {\itshape\small Source: US Bureau of Labor Statistics via FRED, series CUUR0000SERG02, CUSR0000SEEE, CPIAUCSL.}
 \end{figure}
 
-Brynjolfsson, Collis, and Eggers (2019) measured consumer surplus from digital services using incentive-compatible discrete-choice experiments.[^6] Their median willingness-to-accept estimates: $17,530 per year to forgo search engines, $8,414 for email, $3,648 for digital maps (Fig. 2). E-commerce registered $842 per year. Amazon Prime at $139 per year sits in a comparable surplus regime: users reveal through continued subscription that the service is worth substantially more than its price. A sceptic notes that Amazon has raised the Prime fee from $79 to $139 since 2014 and has expanded on-platform advertising, both of which erode surplus at the margin. The objection has force but not enough. Renewal rates above ninety per cent through successive price rises indicate that willingness-to-pay has risen faster than the fee, and the surplus gap, while narrower than a decade ago, remains substantially positive.[^22]
+Surplus evidence sharpens the picture. Brynjolfsson, Collis, and Eggers estimated median willingness-to-accept compensation of $842 per year to forgo e-commerce entirely (Fig. 2).[^4] Amazon Prime costs $139. CIRP reports first-year renewal at 93 per cent and second-year retention at 98 per cent, held steady through a fee increase from $79 to $139 since 2014.[^5] Willingness-to-pay has outrun the price. The surplus gap is narrower than a decade ago. It has not closed.
 
 \begin{figure}[H]
 \centering
@@ -32,17 +30,19 @@ Brynjolfsson, Collis, and Eggers (2019) measured consumer surplus from digital s
 {\itshape\small Source: Brynjolfsson, Collis \& Eggers (2019), PNAS 116(15), Table 2.}
 \end{figure}
 
-The objection that Amazon wields monopoly power in 2026 founders on the same distinction. Amazon holds roughly 40% of US e-commerce but only 6.6% of total US retail.[^7] [^8] The dual statistic matters: 'dominates online retail' and 'controls retail' are different claims, and the second is false. Bork's consumer-welfare standard draws the relevant line: scale is not monopoly power, and only monopoly power constitutes consumer harm in the welfare-economic sense.[^9] Amazon's sustained price discipline under pressure from Walmart, Costco, and Temu/Shein confirms scale rather than the conditions for monopoly rent.
+The relevant counterfactual is not an Amazon-free world with the same prices. It is the world of Borders and Circuit City — higher margins, thinner selection, slower access. That world existed. The price data record its dissolution.
 
-## Wages, Monopsony, and the Contested Labour Literature
+Scale, finally, is not monopoly. Amazon commands roughly 40 per cent of US e-commerce but only 6.6 per cent of total retail.[^6] [^7] The first figure sounds dominant; the second does not. Bork's consumer-welfare standard fixes the operative line: market power that cannot raise prices is not monopoly in any welfare-relevant sense.[^8]
 
-The labour case against Amazon is more serious than the customer case. In 2021, Amazon's serious injury rate ran at 6.8 per 100 full-time equivalent workers, against 3.3 at non-Amazon warehouses.[^10] Productivity quotas are tight, monitored algorithmically, and enforced through termination. Amazon has fought unionisation drives with well-documented aggression. None of this is in dispute.
+## The Labour Channel
 
-The economic question, though, is more demanding than the moral intuition. 'Exploitation' in a labour market has technical meaning: it requires that the employer exercise monopsony power to hold wages persistently below the worker's marginal product, in conditions where the worker cannot realistically exit. Manning (2003) formalises three conditions for monopsony harm: limited worker mobility, concentrated employer demand in the relevant market, and a sustained gap between wages paid and marginal product.[^11] The test is whether Amazon satisfies these conditions, not whether its warehouses are pleasant places to work.
+The labour case demands more care. Amazon's serious-injury rate in 2021 stood at 6.8 per 100 full-time-equivalent workers — double the warehouse average.[^9] Turnover exceeds 150 per cent per year.[^10] Quotas are algorithmically enforced, termination is swift, and unionisation efforts face well-documented resistance. These are real costs borne by real workers.
 
-Jones and Zipperer (2018) produced the most cited critical study. Their headline finding: a fulfilment centre opening produces a roughly 30% increase in warehouse employment in the host county, but no statistically significant increase in overall private-sector employment, suggesting warehouse hiring is offset by displacement in other sectors.[^12] The methodology is sound. But the data runs through 2015, and the displacement was measured when Amazon paid near-minimum wages. Amazon announced a $15 minimum starting wage in October 2018, doubling its wage floor in a single quarter.[^13] The post-2018 labour market is structurally different.
+The economic question, however, is narrower than the moral one. Manning formalises monopsony exploitation through three jointly necessary conditions: limited worker mobility, concentrated employer demand in the relevant market, and a sustained gap between wages paid and the marginal revenue product of labour.[^11]
 
-Post-2018 studies reverse the sign. Cunningham (2024) finds +1.0 percentage point employment and +0.7% wages in metropolitan areas receiving Amazon fulfilment centres.[^14] Oxford Economics (2025) reports +2.6% weekly wages over five years across 55 counties, alongside a 0.48 percentage point drop in Medicaid enrolment.[^15] The temporal gradient is clear: more recent data yields more positive findings, with the $15 wage floor as the most plausible structural break.
+Pre-2018 evidence is troubling. Jones and Zipperer found that fulfilment-centre openings generated warehouse jobs but no net private-sector employment growth — displacement rather than creation.[^12] Rigorous methodology. But the data end in 2015, and the wage regime changed decisively in October 2018 when Amazon doubled its floor to $15 per hour.[^13]
+
+After 2018, the sign reverses. Cunningham (2024) reports a one-percentage-point employment gain and 0.7 per cent wage increase in host metropolitan areas.[^14] Oxford Economics (2025) finds 2.6 per cent higher weekly wages over five years and a 0.48-percentage-point decline in Medicaid enrolment across 55 counties.[^15] From 2021 onward, Amazon's starting wage exceeds the BLS warehousing median in every measured year (Fig. 3).
 
 \begin{figure}[H]
 \centering
@@ -53,13 +53,15 @@ Post-2018 studies reverse the sign. Cunningham (2024) finds +1.0 percentage poin
 {\itshape\small Source: Amazon press releases; US Department of Labor (FRED series STTMINWGFG); BLS Occupational Employment Statistics (occupation code 53-7065).}
 \end{figure}
 
-Applied to Amazon, Manning's three conditions fail on the evidence. Worker mobility is high: Amazon's own turnover rate, frequently reported above 100% annually at fulfilment centres, confirms that exit is a meaningful option.[^16] Employer demand is not concentrated: Amazon competes for warehouse labour against retail, food service, and logistics employers in every metropolitan area it enters, and Cunningham's data shows local warehousing wages rising after Amazon entry, not falling.[^14] Wages are not persistently below marginal product: post-2018, Amazon's starting wage exceeds the BLS warehousing median in every year from 2021 onward (Fig. 3). All three conditions point the same direction.
+A subtler objection survives. Azar, Marinescu, and Steinbaum demonstrate that labour-market concentration depresses wages below the competitive equilibrium even when posted wages exceed statutory minimums.[^16] A firm can pay above the floor and still pay below the marginal product. In aggregate, Manning's three conditions fail: turnover proves mobility, metropolitan competition disperses demand, and the post-2018 wage data close the gap. But in thin local markets where Amazon dominates warehouse hiring, the distance between the posted wage and the competitive marginal product remains unmeasured.
 
-A workplace can be demanding without being exploitative in the sense the term carries in labour economics. The relevant comparator is not an idealised job the worker could not have taken; it is the realistic alternative available at the same time in the same labour market, and on that comparator the post-2018 data places Amazon above the alternative.
+Wages, moreover, are not the only burden. Amazon's warehouses impose costs invisible in BLS statistics: sustained physical strain, algorithmic surveillance, minimal schedule autonomy. A worker earning $19 per hour under continuous automated monitoring is not in the same position as one earning $17 under conventional supervision. The wage advantage is real. Whether it compensates for the non-wage cost is an empirical question the literature has not yet answered.
 
-## The Schumpeterian Channel
+The aggregate verdict is acquittal. The local verdict remains open.
 
-If neither customers nor workers paid for Bezos's fortune, the source must lie elsewhere. The answer is in the bankruptcy data. Between 2008 and 2020, seven major US retailers filed for Chapter 11: Circuit City (2008), Borders (2011), RadioShack (2015), Sports Authority (2016), Toys R Us (2017), Sears (2018), and Pier 1 (2020).[^17] Each lost share to a firm whose logistics were faster, prices lower, and selection larger.
+## The Schumpeterian Transfer
+
+If neither customers nor workers funded the fortune, the source lies in the bankruptcy record. Between 2008 and 2020, seven major US retailers entered Chapter 11: Circuit City, Borders, RadioShack, Sports Authority, Toys R Us, Sears, Pier 1 (Fig. 4).[^17]
 
 \begin{figure}[H]
 \centering
@@ -70,55 +72,70 @@ If neither customers nor workers paid for Bezos's fortune, the source must lie e
 {\itshape\small Source: Amazon 10-K filings; S\&P Global Market Intelligence retail bankruptcy database.}
 \end{figure}
 
-The transfer ran from the equity holders of less efficient firms to those of a more efficient one, mediated by customers who selected the better option. Customers did not fund the transfer. They triggered it by exercising choice, and the value of the incumbents' lost market share flowed to the firm that earned it. Schumpeter called this the 'perennial gale of creative destruction': the process by which competitive economies dissolve the rents of incumbents and reallocate them to more productive entrants, which he identified as 'the essential fact about capitalism.'[^18]
+Each lost share to a firm with faster logistics, lower prices, and wider selection. The transfer ran from incumbent equity to entrant equity, mediated by customers who chose the better option. Consider Borders. A book buyer in 1997 paid five dollars more than she would later pay at Amazon. That margin was not earned through superior productivity. It was a rent sustained by the absence of an alternative. When the alternative arrived, the rent dissolved and the five dollars returned to the buyer. Borders' shareholders lost a privilege, not a property.
 
-The moral question sharpens once the mechanism is named. Consider what Borders lost. A book buyer in 1997 paid five dollars more for the same title at Borders than she would later pay at Amazon. That five dollars was not a return on Borders' productive superiority; it was a rent sustained by the absence of a viable alternative. When the alternative arrived, the rent dissolved. The five dollars returned to the buyer. Borders' shareholders lost not a property but a privilege, and the distinction matters.
+Schumpeter named this the 'perennial gale of creative destruction' — the mechanism by which competitive economies dissolve incumbent rents and reallocate them to more productive entrants, which he called 'the essential fact about capitalism.'[^18] Bezos's fortune tracks that mechanism with unusual precision.
 
-Locke's *Second Treatise* supplies the test. Property, on Locke's account, originates in labour: 'the labour of his body, and the work of his hands, we may say, are properly his.'[^19] Bezos's wealth corresponds to a productive contribution that did not previously exist: a retail logistics system serving hundreds of millions of customers at lower cost than any predecessor. The proviso asks a harder question: does the accumulation leave 'enough, and as good, left in common for others'?[^19b] The evidence from Sections 2 and 3 answers directly. Customers retained more surplus. Workers earned higher wages after 2018. The only party left worse off was the incumbent shareholder, and the incumbent's margin was not Lockean property. It was a conditional rent that the proviso was never designed to protect.
+## The Question's Blind Spot
 
-Bezos's fortune, tested against both the Schumpeterian mechanism and the Lockean standard, is a textbook case of wealth that tracks productive contribution rather than extraction.
+The Schumpeterian defence covers the two channels the question names. It does not cover a third.
 
-## The Conflation Diagnosis
+Amazon's Marketplace hosts roughly two million active third-party sellers, generating 60 per cent of units sold in 2023.[^19] These sellers pay referral fees of 8–15 per cent, Fulfilment by Amazon charges averaging 20–35 per cent, and increasingly unavoidable advertising costs to maintain search visibility. The Institute for Local Self-Reliance estimates Amazon's effective take rate on third-party sales reached 55 per cent by 2023.[^20]
 
-The analysis points one way; the unease persists. That gap deserves an explanation, and the explanation is a persistent conflation. Two concerns, each legitimate on its own terms, are being treated as if they were one.
+This is not creative destruction. It is tollbooth rent extraction on a two-sided platform, of the kind Rochet and Tirole formalised: a platform operator leveraging control over consumer access to appropriate surplus from the other side of the market.[^21] Manning's monopsony conditions — constrained exit, concentrated demand, a widening gap between value created and value retained — are more plausibly met for Marketplace sellers than for warehouse workers. Amazon controls 40 per cent of e-commerce traffic. Rebuilding independent distribution is prohibitively expensive for most small merchants. The sellers remain because leaving is worse, not because the terms are fair.
 
-The first is distributional. A private fortune of two hundred billion dollars concentrates political influence in ways that sit uncomfortably with democratic equality, regardless of how the fortune was made. This concern is real and serious, and the appropriate responses to it are taxation policy and antitrust enforcement, both of which are political choices available to democratic societies. They operate downstream of the source-of-fortune question, not within it. Treating 'we should tax extreme wealth more heavily' as equivalent to 'this wealth was stolen' collapses a policy argument into a moral accusation, and the collapse obscures both.
+The question asks about customers and employees. It should also ask about suppliers.
 
-The second is structural. Markets operating at continental scale produce outcomes that feel disproportionate even when each underlying transaction is voluntary and mutually beneficial. A person who improves the logistics of a continent by ten per cent will, under any plausible system of property rights, become extraordinarily rich. That this feels excessive is a fact about the architecture of capitalism, not about the conduct of a particular capitalist. The honest version of the objection is a critique of capitalism's scale dynamics. What survives is a critique of the system. The critique that names Bezos is a category error.
+## The Lockean Test
+
+Locke's proviso demands that appropriation leave 'enough, and as good, left in common for others.'[^22] Applied to consumers and workers, the evidence satisfies it. Customers retained surplus. Workers earned higher wages after 2018. The labour market was not depleted.
+
+Applied to the digital marketplace, the verdict is less settled. Amazon's control of e-commerce infrastructure begins to resemble what the proviso was designed to prevent: an enclosure of the commons that forecloses opportunity for those who follow. The proviso does not prohibit enrichment. It prohibits enrichment that depletes the shared resource from which others must draw. Whether a 55 per cent take rate constitutes depletion or a fair price for superior logistics is the question Locke's framework poses — and cannot, alone, resolve.
 
 ## Conclusion
 
-The consumer-surplus evidence and eighteen years of price data show that Amazon's customers were not the source of Bezos's fortune. The post-2018 wage and employment data show that Amazon's workers were not the source either. The bankruptcy record identifies the actual transfer: the equity holders of less efficient retailers lost rents they had been extracting from the same customers Amazon went on to serve, and that value flowed to the shareholders of the more efficient firm.
+Bezos did not get rich at the expense of his customers. Eighteen years of price deflation, sustained surplus, and 93 per cent renewal rates rule that out. He did not get rich at the expense of his employees — not after October 2018, when the wage and employment data reversed. The wealth came from the destruction of incumbent retail rents: a Schumpeterian transfer funded by competitor equity and triggered by consumer choice.
 
-The mechanism is Schumpeterian creative destruction. The transfer dissolved incumbent rents rather than creating new ones. Tested against Locke's proviso, the accumulation left customers, workers, and the broader labour market strictly better off. The only losers were the holders of conditional privileges that competition was always entitled to remove.
+But the question is framed too narrowly. A third party — the platform seller — bears costs that look less like creative destruction and more like enclosure. The answer to the question as posed is *neither*. The answer to the question that should have been posed is more complicated, and more honest.
 
-To answer the question as posed: neither.
+\newpage
 
-[^1]: The question as posed ('at the expense of his customers, his employees, neither or both?') already separates these categories. The task is to take the separation seriously.
-[^2]: Joseph A. Schumpeter, *Capitalism, Socialism and Democracy* (New York: Harper & Brothers, 1942), 83.
+## Endnotes
+
+\theendnotes
+
+[^1]: Lina Khan, 'Amazon's Antitrust Paradox,' *Yale Law Journal* 126, no. 3 (January 2017): 710–805.
+[^2]: US Bureau of Labor Statistics, FRED series CUUR0000SERG02 (recreational books), CUSR0000SEEE (information technology, hardware and services), and CPIAUCSL (headline CPI). Data rebased to 2006 = 100.
 [^3]: Jeff Bezos, 'Letter to Shareholders,' Amazon.com 1997 Annual Report.
-[^4]: Lina Khan, 'Amazon's Antitrust Paradox,' *Yale Law Journal* 126, no. 3 (January 2017): 710–805.
-[^5]: US Bureau of Labor Statistics, FRED series CUUR0000SERG02 (recreational books), CUSR0000SEEE (information technology, hardware and services), and CPIAUCSL (headline CPI). Data rebased to 2006 = 100.
-[^6]: Erik Brynjolfsson, Avinash Collis, and Felix Eggers, 'Using Massive Online Choice Experiments to Measure Changes in Well-Being,' *Proceedings of the National Academy of Sciences* 116, no. 15 (2019): 7250–7255.
-[^7]: eMarketer, 'US Amazon Ecommerce Forecast 2024,' April 2024.
-[^8]: US Census Bureau, *Quarterly E-Commerce Reports, Q2 2024*.
-[^9]: Robert H. Bork, *The Antitrust Paradox: A Policy at War with Itself* (New York: Basic Books, 1978).
-[^10]: Strategic Organizing Center, 'The Injury Machine: How Amazon's Production System Hurts Workers,' April 2022, https://thesoc.org/resources/the-injury-machine-how-amazons-production-system-hurts-workers/. Based on Amazon-submitted OSHA Injury Tracking Application data for 2021: serious injury rate of 6.8 per 100 full-time equivalent workers at Amazon facilities versus 3.3 per 100 at non-Amazon warehouses.
+[^4]: Erik Brynjolfsson, Avinash Collis, and Felix Eggers, 'Using Massive Online Choice Experiments to Measure Changes in Well-Being,' *Proceedings of the National Academy of Sciences* 116, no. 15 (2019): 7250–7255.
+[^5]: Consumer Intelligence Research Partners (CIRP), US Amazon Prime membership surveys, 2016–2024. CIRP reported a first-year renewal rate of 93% and a second-year retention rate of 98%. See also *Retail Dive*, 16 June 2016, reporting earlier CIRP data at 91%.
+[^6]: eMarketer, 'US Amazon Ecommerce Forecast 2024,' April 2024.
+[^7]: US Census Bureau, *Quarterly E-Commerce Reports, Q2 2024*.
+[^8]: Robert H. Bork, *The Antitrust Paradox: A Policy at War with Itself* (New York: Basic Books, 1978).
+[^9]: Strategic Organizing Center, 'The Injury Machine: How Amazon's Production System Hurts Workers,' April 2022. Based on Amazon-submitted OSHA data: 6.8 per 100 FTE at Amazon versus 3.3 per 100 at non-Amazon warehouses.
+[^10]: Jodi Kantor, Karen Weise, and Grace Ashford, 'The Amazon That Customers Don't See,' *New York Times*, 15 June 2021. Internal documents showed annual warehouse turnover of approximately 150%.
 [^11]: Alan Manning, *Monopsony in Motion: Imperfect Competition in Labor Markets* (Princeton: Princeton University Press, 2003).
 [^12]: Janelle Jones and Ben Zipperer, 'Unfulfilled Promises: Amazon Fulfillment Centers Do Not Generate Broad-Based Employment Growth,' Economic Policy Institute, 1 February 2018.
-[^13]: 'Our $15 Minimum Wage,' About Amazon, 2 October 2018, https://www.aboutamazon.com/news/company-news/our-15-minimum-wage.
-[^14]: Evan Cunningham, 'Local Labor Market Effects of Amazon,' working paper, University of Minnesota, 2024, https://www.evanrcunningham.com/research.
-[^15]: Oxford Economics, 'Amazon's Impact on Local Economies,' commissioned report, October 2025, https://www.aboutamazon.com/news/policy-news-views/amazon-fulfillment-centers-local-economy-oxford-research.
-[^16]: Jodi Kantor, Karen Weise, and Grace Ashford, 'The Amazon That Customers Don't See,' *New York Times*, 15 June 2021. Internal Amazon documents showed annual warehouse turnover of approximately 150%, nearly double the rate at comparable employers.
-[^17]: S&P Global Market Intelligence, retail bankruptcy database. Filing years: Circuit City (November 2008), Borders Group (February 2011), RadioShack (February 2015), Sports Authority (March 2016), Toys 'R' Us (September 2017), Sears Holdings (October 2018), Pier 1 Imports (February 2020).
-[^18]: Schumpeter, *Capitalism*, 83.
-[^19]: John Locke, *Second Treatise of Government* (London, 1689), §27.
-[^19b]: Ibid.
-[^22]: Consumer Intelligence Research Partners (CIRP), US Amazon Prime membership surveys, 2016–2024. CIRP reported a first-year renewal rate of 93% and a second-year retention rate of 98%. See 'Study: 91% of First-Time Amazon Prime Subscribers Renew for a Second Year,' *Retail Dive*, 16 June 2016, reporting earlier CIRP data at 91%.
+[^13]: 'Our $15 Minimum Wage,' About Amazon, 2 October 2018.
+[^14]: Evan Cunningham, 'Local Labor Market Effects of Amazon,' working paper, University of Minnesota, 2024.
+[^15]: Oxford Economics, 'Amazon's Impact on Local Economies,' commissioned report, October 2025.
+[^16]: José Azar, Ioana Marinescu, and Marshall Steinbaum, 'Labor Market Concentration,' *Journal of Human Resources* 57, no. S (2022): S167–S199.
+[^17]: S&P Global Market Intelligence, retail bankruptcy database. Filing years: Circuit City (2008), Borders (2011), RadioShack (2015), Sports Authority (2016), Toys R Us (2017), Sears (2018), Pier 1 (2020).
+[^18]: Joseph A. Schumpeter, *Capitalism, Socialism and Democracy* (New York: Harper & Brothers, 1942), 83.
+[^19]: Amazon.com, Inc., *Annual Report (10-K), Fiscal Year 2023*. Third-party sellers accounted for more than 60% of units sold.
+[^20]: Institute for Local Self-Reliance, 'Amazon's Toll Road,' December 2023. Effective take rate includes referral fees, Fulfilment by Amazon charges, and advertising costs.
+[^21]: Jean-Charles Rochet and Jean Tirole, 'Platform Competition in Two-Sided Markets,' *Journal of the European Economic Association* 1, no. 4 (2003): 990–1029.
+[^22]: John Locke, *Second Treatise of Government* (London, 1689), §27.
+
+\newpage
 
 ## Bibliography
 
-Amazon Staff. 'Our $15 Minimum Wage.' About Amazon, 2 October 2018. https://www.aboutamazon.com/news/company-news/our-15-minimum-wage.
+Amazon.com, Inc. *Annual Report (10-K), Fiscal Year 2023*. Seattle: Amazon.com, 2024.
+
+Amazon Staff. 'Our $15 Minimum Wage.' About Amazon, 2 October 2018.
+
+Azar, José, Ioana Marinescu, and Marshall Steinbaum. 'Labor Market Concentration.' *Journal of Human Resources* 57, no. S (2022): S167–S199.
 
 Bezos, Jeff. 'Letter to Shareholders.' Amazon.com 1997 Annual Report.
 
@@ -126,9 +143,13 @@ Bork, Robert H. *The Antitrust Paradox: A Policy at War with Itself*. New York: 
 
 Brynjolfsson, Erik, Avinash Collis, and Felix Eggers. 'Using Massive Online Choice Experiments to Measure Changes in Well-Being.' *Proceedings of the National Academy of Sciences* 116, no. 15 (2019): 7250–7255.
 
-Cunningham, Evan. 'Local Labor Market Effects of Amazon.' Working paper, University of Minnesota, 2024. https://www.evanrcunningham.com/research.
+Consumer Intelligence Research Partners. US Amazon Prime Membership Surveys, 2016–2024. Chicago: CIRP, 2024.
+
+Cunningham, Evan. 'Local Labor Market Effects of Amazon.' Working paper, University of Minnesota, 2024.
 
 eMarketer. 'US Amazon Ecommerce Forecast 2024.' Insider Intelligence, April 2024.
+
+Institute for Local Self-Reliance. 'Amazon's Toll Road.' December 2023.
 
 Jones, Janelle, and Ben Zipperer. 'Unfulfilled Promises: Amazon Fulfillment Centers Do Not Generate Broad-Based Employment Growth.' Economic Policy Institute, 1 February 2018.
 
@@ -140,14 +161,16 @@ Locke, John. *Second Treatise of Government*. London, 1689.
 
 Manning, Alan. *Monopsony in Motion: Imperfect Competition in Labor Markets*. Princeton: Princeton University Press, 2003.
 
-Oxford Economics. 'Amazon's Impact on Local Economies.' Commissioned report, October 2025. https://www.aboutamazon.com/news/policy-news-views/amazon-fulfillment-centers-local-economy-oxford-research.
+Oxford Economics. 'Amazon's Impact on Local Economies.' Commissioned report, October 2025.
+
+Rochet, Jean-Charles, and Jean Tirole. 'Platform Competition in Two-Sided Markets.' *Journal of the European Economic Association* 1, no. 4 (2003): 990–1029.
 
 Schumpeter, Joseph A. *Capitalism, Socialism and Democracy*. New York: Harper & Brothers, 1942.
 
 S&P Global Market Intelligence. *Retail Bankruptcy Database*. New York: S&P Global, accessed 2025.
 
-Strategic Organizing Center. 'The Injury Machine: How Amazon's Production System Hurts Workers.' April 2022. https://thesoc.org/resources/the-injury-machine-how-amazons-production-system-hurts-workers/.
+Strategic Organizing Center. 'The Injury Machine: How Amazon's Production System Hurts Workers.' April 2022.
 
-US Bureau of Labor Statistics. Consumer Price Index and Quarterly Census of Employment and Wages, retrieved from FRED, Federal Reserve Bank of St. Louis. Series CUUR0000SERG02 (Recreational Books), CUSR0000SEEE (Information Technology, Hardware and Services), CPIAUCSL (All Items), STTMINWGFG (Federal Minimum Wage).
+US Bureau of Labor Statistics. Consumer Price Index and Occupational Employment Statistics, retrieved from FRED, Federal Reserve Bank of St. Louis. Series CUUR0000SERG02, CUSR0000SEEE, CPIAUCSL, STTMINWGFG.
 
 US Census Bureau. *Quarterly E-Commerce Reports, Q2 2024*. Suitland, MD: US Department of Commerce, 2024.
