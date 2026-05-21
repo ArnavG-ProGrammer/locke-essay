@@ -21,7 +21,7 @@ Lina Khan's 'Amazon's Antitrust Paradox' (2017) presents the strongest counter-a
 {\itshape\small Source: US Bureau of Labor Statistics via FRED, series CUUR0000SERG02, CUSR0000SEEE, CPIAUCSL.}
 \end{figure}
 
-Brynjolfsson, Collis, and Eggers (2019) measured consumer surplus from digital services using incentive-compatible discrete-choice experiments.[^6] Their median willingness-to-accept estimates: $17,530 per year to forgo search engines, $8,414 for email, $3,648 for digital maps (Fig. 2). E-commerce registered $842 per year. Amazon Prime at $139 per year sits in a comparable surplus regime: users reveal through continued subscription that the service is worth substantially more than its price. A sceptic notes that Amazon has raised the Prime fee from $79 to $139 since 2014 and has expanded on-platform advertising, both of which erode surplus at the margin. The objection has force but not enough. Renewal rates above ninety per cent through successive price rises indicate that willingness-to-pay has risen faster than the fee, and the surplus gap, while narrower than a decade ago, remains substantially positive.
+Brynjolfsson, Collis, and Eggers (2019) measured consumer surplus from digital services using incentive-compatible discrete-choice experiments.[^6] Their median willingness-to-accept estimates: $17,530 per year to forgo search engines, $8,414 for email, $3,648 for digital maps (Fig. 2). E-commerce registered $842 per year. Amazon Prime at $139 per year sits in a comparable surplus regime: users reveal through continued subscription that the service is worth substantially more than its price. A sceptic notes that Amazon has raised the Prime fee from $79 to $139 since 2014 and has expanded on-platform advertising, both of which erode surplus at the margin. The objection has force but not enough. Renewal rates above ninety per cent through successive price rises indicate that willingness-to-pay has risen faster than the fee, and the surplus gap, while narrower than a decade ago, remains substantially positive.[^22]
 
 \begin{figure}[H]
 \centering
@@ -114,6 +114,7 @@ To answer the question as posed: neither.
 [^18]: Schumpeter, *Capitalism*, 83.
 [^19]: John Locke, *Second Treatise of Government* (London, 1689), §27.
 [^19b]: Ibid.
+[^22]: Consumer Intelligence Research Partners (CIRP), US Amazon Prime membership surveys, 2016–2024. CIRP reported a first-year renewal rate of 93% and a second-year retention rate of 98%. See 'Study: 91% of First-Time Amazon Prime Subscribers Renew for a Second Year,' *Retail Dive*, 16 June 2016, reporting earlier CIRP data at 91%.
 
 ## Bibliography
 
