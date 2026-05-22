@@ -2,7 +2,7 @@
 
 Jeff Bezos built a fortune exceeding two hundred billion dollars. The question is who paid. Public debate names two suspects: customers, through monopoly pricing, and employees, through suppressed wages. These are distinct claims — each implying a different mechanism, a different injured party, a different moral verdict — and conflating them collapses the question before it has been asked.
 
-This essay argues that the evidence acquits Bezos on both charges. Customers gained surplus. Workers, after a structural break in 2018, gained wages. The wealth came from the destruction of incumbent retail rents through Schumpeterian creative destruction: value transferred from the equity of less efficient firms to a more efficient entrant, mediated by consumer choice. But the defence is incomplete if it stops there. The question names two parties and omits a third. Amazon's Marketplace sellers — two million independent merchants — face platform fees that now absorb more than half their revenue. The answer to the question as posed is *neither*. The question itself, however, is poorly aimed.
+This essay argues that the evidence acquits Bezos on both charges. Customers gained surplus. Workers, after a structural break in 2018, gained wages. The wealth came from the destruction of incumbent retail rents through Schumpeterian creative destruction: value transferred from the equity of less efficient firms to a more efficient entrant, mediated by consumer choice. But the defence is incomplete if it stops there. The question names two parties and omits a third. Amazon's Marketplace sellers — two million independent merchants — face platform fees that by some estimates absorb close to half their revenue. The answer to the question as posed is *neither*. The question itself, however, is poorly aimed.
 
 ## The Consumer Channel
 
@@ -131,8 +131,6 @@ But the question is framed too narrowly. A third party — the platform seller �
 
 ## Bibliography
 
-Jassy, Andy. '2022 Letter to Shareholders.' Amazon.com, April 2023.
-
 Amazon Staff. 'Our $15 Minimum Wage.' About Amazon, 2 October 2018.
 
 Azar, José, Ioana Marinescu, and Marshall Steinbaum. 'Labor Market Concentration.' NBER Working Paper No. 24147, 2017; revised.
@@ -150,6 +148,8 @@ Cunningham, Evan. 'Local Labor Market Effects of Amazon.' Working paper, Univers
 eMarketer. 'US Amazon Ecommerce Forecast 2024.' Insider Intelligence, April 2024.
 
 Institute for Local Self-Reliance. 'Amazon's Toll Road.' December 2021.
+
+Jassy, Andy. '2022 Letter to Shareholders.' Amazon.com, April 2023.
 
 Jones, Janelle, and Ben Zipperer. 'Unfulfilled Promises: Amazon Fulfillment Centers Do Not Generate Broad-Based Employment Growth.' Economic Policy Institute, 1 February 2018.
 
