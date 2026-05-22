@@ -19,7 +19,7 @@ BLS data from 2006 to 2024 show unbroken deflation in Amazon's core categories: 
 {\itshape\small Source: US Bureau of Labor Statistics via FRED, series CUUR0000SERG02, CUSR0000SEEE, CPIAUCSL.}
 \end{figure}
 
-Surplus evidence sharpens the picture. Brynjolfsson, Collis, and Eggers estimated median willingness-to-accept compensation of $842 per year to forgo e-commerce entirely (Fig. 2).[^4] Amazon Prime costs $139. CIRP reports first-year renewal at 93 per cent and second-year retention at 98 per cent, held steady through a fee increase from $79 to $139 since 2014.[^5] Willingness-to-pay has outrun the price. The surplus gap is narrower than a decade ago. It has not closed.
+Surplus evidence sharpens the picture. Brynjolfsson, Collis, and Eggers estimated median willingness-to-accept compensation of $842 per year to forgo e-commerce entirely (Fig. 2).[^4] Amazon Prime costs $139. CIRP reports first-year renewal at 93 per cent and second-year retention at 98 per cent, held steady through a fee increase from $79 in 2014 to $139 in 2022.[^5] Willingness-to-pay has outrun the price. The surplus gap is narrower than a decade ago. It has not closed.
 
 \begin{figure}[H]
 \centering
@@ -80,7 +80,7 @@ Schumpeter named this the 'perennial gale of creative destruction' — the mecha
 
 The Schumpeterian defence covers the two channels the question names. It does not cover a third.
 
-Amazon's Marketplace hosts roughly two million active third-party sellers, generating 60 per cent of units sold in 2023.[^19] These sellers pay referral fees of 8–15 per cent, Fulfilment by Amazon charges averaging 20–35 per cent, and increasingly unavoidable advertising costs to maintain search visibility. The Institute for Local Self-Reliance estimates Amazon's effective take rate on third-party sales reached 55 per cent by 2023.[^20]
+Amazon's Marketplace hosts roughly two million active third-party sellers, generating 60 per cent of units sold in 2023.[^19] These sellers pay referral fees of 8–15 per cent, Fulfilment by Amazon charges averaging 20–35 per cent, and increasingly unavoidable advertising costs to maintain search visibility. The Institute for Local Self-Reliance found Amazon's average cut of independent-seller revenue reached 34 per cent by 2021, up from 19 per cent in 2014, and industry fee analyses put the all-in cost to a seller using fulfilment and advertising near half of revenue.[^20]
 
 This is not creative destruction. It is tollbooth rent extraction on a two-sided platform, of the kind Rochet and Tirole formalised: a platform operator leveraging control over consumer access to appropriate surplus from the other side of the market.[^21] Manning's monopsony conditions — constrained exit, concentrated demand, a widening gap between value created and value retained — are more plausibly met for Marketplace sellers than for warehouse workers. Amazon controls 40 per cent of e-commerce traffic. Rebuilding independent distribution is prohibitively expensive for most small merchants. The sellers remain because leaving is worse, not because the terms are fair.
 
@@ -90,7 +90,7 @@ The question asks about customers and employees. It should also ask about suppli
 
 Locke's proviso demands that appropriation leave 'enough, and as good, left in common for others.'[^22] Applied to consumers and workers, the evidence satisfies it. Customers retained surplus. Workers earned higher wages after 2018. The labour market was not depleted.
 
-Applied to the digital marketplace, the verdict is less settled. Amazon's control of e-commerce infrastructure begins to resemble what the proviso was designed to prevent: an enclosure of the commons that forecloses opportunity for those who follow. The proviso does not prohibit enrichment. It prohibits enrichment that depletes the shared resource from which others must draw. Whether a 55 per cent take rate constitutes depletion or a fair price for superior logistics is the question Locke's framework poses — and cannot, alone, resolve.
+Applied to the digital marketplace, the verdict is less settled. Amazon's control of e-commerce infrastructure begins to resemble what the proviso was designed to prevent: an enclosure of the commons that forecloses opportunity for those who follow. The proviso does not prohibit enrichment. It prohibits enrichment that depletes the shared resource from which others must draw. Whether a take rate approaching half of seller revenue constitutes depletion or a fair price for superior logistics is the question Locke's framework poses — and cannot, alone, resolve.
 
 ## Conclusion
 
@@ -108,7 +108,7 @@ But the question is framed too narrowly. A third party — the platform seller �
 [^2]: US Bureau of Labor Statistics, FRED series CUUR0000SERG02 (recreational books), CUSR0000SEEE (information technology, hardware and services), and CPIAUCSL (headline CPI). Data rebased to 2006 = 100.
 [^3]: Jeff Bezos, 'Letter to Shareholders,' Amazon.com 1997 Annual Report.
 [^4]: Erik Brynjolfsson, Avinash Collis, and Felix Eggers, 'Using Massive Online Choice Experiments to Measure Changes in Well-Being,' *Proceedings of the National Academy of Sciences* 116, no. 15 (2019): 7250–7255.
-[^5]: Consumer Intelligence Research Partners (CIRP), US Amazon Prime membership surveys, 2016–2024. CIRP reported a first-year renewal rate of 93% and a second-year retention rate of 98%. See also *Retail Dive*, 16 June 2016, reporting earlier CIRP data at 91%.
+[^5]: Consumer Intelligence Research Partners (CIRP), Amazon Prime subscriber and renewal surveys, based on quarterly surveys of US Amazon shoppers. As of March 2021, CIRP estimated a first-year renewal rate of 93% and a post-first-year retention rate of 98%, sustained through successive fee increases since 2014.
 [^6]: eMarketer, 'US Amazon Ecommerce Forecast 2024,' April 2024.
 [^7]: US Census Bureau, *Quarterly E-Commerce Reports, Q2 2024*.
 [^8]: Robert H. Bork, *The Antitrust Paradox: A Policy at War with Itself* (New York: Basic Books, 1978).
@@ -119,11 +119,11 @@ But the question is framed too narrowly. A third party — the platform seller �
 [^13]: 'Our $15 Minimum Wage,' About Amazon, 2 October 2018.
 [^14]: Evan Cunningham, 'Local Labor Market Effects of Amazon,' working paper, University of Minnesota, 2024.
 [^15]: Oxford Economics, 'Amazon's Impact on Local Economies,' commissioned report, October 2025.
-[^16]: José Azar, Ioana Marinescu, and Marshall Steinbaum, 'Labor Market Concentration,' *Journal of Human Resources* 57, no. S (2022): S167–S199.
+[^16]: José Azar, Ioana Marinescu, and Marshall Steinbaum, 'Labor Market Concentration,' NBER Working Paper No. 24147 (2017; revised).
 [^17]: S&P Global Market Intelligence, retail bankruptcy database. Filing years: Circuit City (2008), Borders (2011), RadioShack (2015), Sports Authority (2016), Toys R Us (2017), Sears (2018), Pier 1 (2020).
 [^18]: Joseph A. Schumpeter, *Capitalism, Socialism and Democracy* (New York: Harper & Brothers, 1942), 83.
-[^19]: Amazon.com, Inc., *Annual Report (10-K), Fiscal Year 2023*. Third-party sellers accounted for more than 60% of units sold.
-[^20]: Institute for Local Self-Reliance, 'Amazon's Toll Road,' December 2023. Effective take rate includes referral fees, Fulfilment by Amazon charges, and advertising costs.
+[^19]: Amazon.com, Inc., *2022 Small Business Empowerment Report* (May 2023). Amazon reported that independent sellers accounted for more than 60% of sales in its stores. Corroborated by CFO Brian Olsavsky, Q1 2023 earnings call (59% of unit sales).
+[^20]: Institute for Local Self-Reliance, 'Amazon's Toll Road,' December 2021. ILSR estimated Amazon's average take from independent sellers at 34% of seller revenue in 2021, up from 30% in 2018 and 19% in 2014, combining referral fees, Fulfilment by Amazon charges, and advertising.
 [^21]: Jean-Charles Rochet and Jean Tirole, 'Platform Competition in Two-Sided Markets,' *Journal of the European Economic Association* 1, no. 4 (2003): 990–1029.
 [^22]: John Locke, *Second Treatise of Government* (London, 1689), §27.
 
@@ -131,11 +131,11 @@ But the question is framed too narrowly. A third party — the platform seller �
 
 ## Bibliography
 
-Amazon.com, Inc. *Annual Report (10-K), Fiscal Year 2023*. Seattle: Amazon.com, 2024.
+Amazon.com, Inc. *2022 Small Business Empowerment Report*. Seattle: Amazon.com, May 2023.
 
 Amazon Staff. 'Our $15 Minimum Wage.' About Amazon, 2 October 2018.
 
-Azar, José, Ioana Marinescu, and Marshall Steinbaum. 'Labor Market Concentration.' *Journal of Human Resources* 57, no. S (2022): S167–S199.
+Azar, José, Ioana Marinescu, and Marshall Steinbaum. 'Labor Market Concentration.' NBER Working Paper No. 24147, 2017; revised.
 
 Bezos, Jeff. 'Letter to Shareholders.' Amazon.com 1997 Annual Report.
 
@@ -149,7 +149,7 @@ Cunningham, Evan. 'Local Labor Market Effects of Amazon.' Working paper, Univers
 
 eMarketer. 'US Amazon Ecommerce Forecast 2024.' Insider Intelligence, April 2024.
 
-Institute for Local Self-Reliance. 'Amazon's Toll Road.' December 2023.
+Institute for Local Self-Reliance. 'Amazon's Toll Road.' December 2021.
 
 Jones, Janelle, and Ben Zipperer. 'Unfulfilled Promises: Amazon Fulfillment Centers Do Not Generate Broad-Based Employment Growth.' Economic Policy Institute, 1 February 2018.
 
